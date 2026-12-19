@@ -2,7 +2,7 @@
 // NODES = the web links of your Heroku bot apps, in the order they should fill up (bot1 fills first).
 module.exports = {
   NODES: [
-    'https://CHANGE_ME_bot1.herokuapp.com',
+    'https://shagi1-634bd703699c.herokuapp.com/',
     'https://CHANGE_ME_bot2.herokuapp.com',
     'https://CHANGE_ME_bot3.herokuapp.com',
     'https://CHANGE_ME_bot4.herokuapp.com',
