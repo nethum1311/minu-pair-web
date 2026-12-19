@@ -1,0 +1,15 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/main.html" },
+    { "source": "/bot", "destination": "/main.html" },
+    { "source": "/pair", "destination": "/main.html" },
+    { "source": "/setting", "destination": "/main.html" },
+    { "source": "/ai", "destination": "/ai.html" },
+    { "source": "/logo.png", "destination": "/api/logo" },
+    { "source": "/code", "destination": "/api/gateway?__p=/" },
+    { "source": "/code/:path*", "destination": "/api/gateway?__p=/:path*" }
+  ],
+  "functions": {
+    "api/gateway.js": { "maxDuration": 60 }
+  }
+}

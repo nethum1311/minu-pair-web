@@ -1,0 +1,7 @@
+{
+  "name": "minu-pair-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MINU XMD pair web (Vercel). Talks to the bot nodes (Heroku apps) from the server side.",
+  "engines": { "node": ">=18" }
+}
