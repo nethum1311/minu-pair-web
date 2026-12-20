@@ -3,7 +3,7 @@
 module.exports = {
   NODES: [
     'https://shagi1-634bd703699c.herokuapp.com/',
-    'https://CHANGE_ME_bot2.herokuapp.com',
+    'https://shagi2-5929406c142e.herokuapp.com/',
     'https://CHANGE_ME_bot3.herokuapp.com',
     'https://CHANGE_ME_bot4.herokuapp.com',
     'https://CHANGE_ME_bot5.herokuapp.com',
